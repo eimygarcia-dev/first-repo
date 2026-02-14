@@ -5,6 +5,6 @@ import org.springframework.web.bind.annotation.RestController;
 public class HolaController {
     @GetMapping("/hola") // Define la ruta URL
     public String saludar() {
-        return "¡Hola! El sistema de pedidos de Grandma's Food está vivo.";
+        return "¡Hola! El sistema de pedidos de Grandma's Food está vivoooooooooooooooooooooooooooooooo.";
     }
 }
